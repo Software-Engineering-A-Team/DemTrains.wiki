@@ -9,4 +9,4 @@ SRS Work breakup:
 * 2.1 & 2.2  : Kurt
 * 2.3 & 2.4  : Nate
 * 2.5        : Matthew
-*3.1 & 3.2   : Jess
+* 3.1 & 3.2   : Jess
